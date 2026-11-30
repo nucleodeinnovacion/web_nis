@@ -1,0 +1,31 @@
+---
+title: "El NIS en FoCo 2026"
+subtitle: "En el Foro de la Comunidad Informática hablamos de cómo pasar del producto tecnológico a la solución de un problema."
+date: "2026-11-28"
+categories: [Charlas, Politica de datos]
+image: "20261128_presentacion_foco_01.jpg"
+toc: false
+---
+
+
+El sábado 28 de noviembre participamos del **Foro de la Comunidad Informática (FoCo) 2026**, organizado por la Asociación Gremial de Computación (AGC) bajo el lema *"Conectados para generar impacto"*. La jornada se realizó en el edificio Cero + Infinito de la Facultad de Ciencias Exactas y Naturales de la UBA, en Ciudad Universitaria, y según la [gacetilla de la organización](https://informaticos.ar/gacetilla-foro-de-la-comunidad-informatica-2026/) reunió a más de 800 personas y más de 25 comunidades informáticas, con 22 charlas, talleres y conversatorios.
+
+Nuestra coordinadora, Betsy Cohen, presentó la charla **"Muy lindo el dashboard… ¿y ahora qué hago con esto?"**, una propuesta para pensar qué pasa cuando un proyecto tecnológico funciona, está bien hecho y, aun así, nadie lo usa.
+
+![Fotos: cortesía AGC.](20261128_presentacion_foco_01.jpg){fig-align="center"}
+
+La charla partió de una situación que más de uno vivió: una organización pide un dashboard, el equipo lo construye con cuidado, la demo sale bien… y seis meses después casi nadie lo abre. El problema no era técnico. El pedido inicial no siempre es el diagnóstico del problema, y muchas veces lo contamos en el idioma de la solución.
+
+A partir de un caso ficticio, y de algunas experiencias de trabajo del NIS, volvimos al día uno del proyecto para rehacerlo con otras preguntas: qué problema intentamos resolver, quién lo necesita y a quién afecta, qué tendría que cambiar para decir que funcionó, qué estamos dando por sentado y qué pasa después de la entrega. Y una pregunta que atraviesa a todas: **¿a quién nos falta preguntarle?**
+
+En el recorrido aparecieron temas que suelen quedar afuera de las conversaciones técnicas: el trabajo invisible de quienes cargan los datos, los indicadores que convierten desigualdades en "mal desempeño", y los sistemas que dependen de una sola persona para seguir funcionando. No se trata de oponer tecnología y ciencias sociales, sino de reconocer que distintos conocimientos ven partes distintas de un mismo problema.
+
+![Fotos: cortesía AGC.](20261128_presentacion_foco_05.jpg){fig-align="center"}
+
+Desde el Núcleo de Innovación Social creemos que estas preguntas no agregan burocracia: ayudan a que el trabajo de los equipos tenga sentido y a que las herramientas que construimos se usen de verdad.
+
+Agradecemos a la AGC y a la organización de FoCo por la invitación y a todas las personas que se acercaron a compartir sus propias experiencias.
+
+Dejamos disponible la ficha con las seis preguntas de la charla, para usar, compartir y adaptar en los propios proyectos:
+
+[Ver la ficha con las seis preguntas](recursos/ficha-foco-2026.qmd){.btn .btn-primary}
