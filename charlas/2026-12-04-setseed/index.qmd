@@ -1,7 +1,7 @@
 ---
 title: "setseed2027"
 subtitle: "Despedimos el año y recibimos el nuevo en comunidad junto a la comunidad de R en Buenos Aires y Rladies"
-date: "2026-11-28"
+date: "2026-12-04"
 categories: [Charlas, IA]
 image: "portada.jpg"
 toc: false
